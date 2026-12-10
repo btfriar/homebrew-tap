@@ -1,6 +1,6 @@
 cask "ovi" do
-  version "0.2.25"
-  sha256 "484a5a9711ba84fe3db7e34a494d7812fd92ec4e679b6b419fcf9792a65d7df9"
+  version "0.2.26"
+  sha256 "2e900565dcaca08adc4fb3ad8c370c108a026b3377215fabf7bde0b7821db739"
 
   url "https://ovi.friar.dev/releases/Ovi-#{version}.dmg"
   name "Ovi"
